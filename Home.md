@@ -1,6 +1,5 @@
 <div align="center">
     <h1>AREA Project</h1>
-    <h3>Accueil Wiki</h3>
 </div>
 
 ## Pourquoi ce projet
