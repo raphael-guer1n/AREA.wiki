@@ -17,7 +17,7 @@
 - Web: Next.js for a fast, SEO-friendly, and easy-to-deploy UI.
 - Mobile: Flutter for a consistent cross-platform experience.
 - Data: PostgreSQL for the primary relational schema (JSONB if needed).
-- Full details and justification: see `technologies.md`.
+- Full details and justification: see Technology Choices page.
 
 ## Quick Repository Organization
 - `README.md`: General project overview and objectives.
