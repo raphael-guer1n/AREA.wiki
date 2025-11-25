@@ -1,25 +1,25 @@
 <div align="center">
-    <h1>AREA Project</h1>
+<h1>AREA Project</h1>
 </div>
 
-## Pourquoi ce projet
-- Plateforme d'automatisation inspirée de IFTTT/Zapier : une Action declenche automatiquement une REAction sur un autre service.
-- Cible : une API REST en Go servie a une interface Web Next.js et une app mobile Flutter.
-- Pour le contexte complet et la licence, voir `README.md` a la racine.
+## Why this project?
+- Automation platform inspired by IFTTT/Zapier: an Action automatically triggers a REAction on another service.
+- Target: a REST API in Go served to a Next.js web interface and a Flutter mobile app.
+- For the complete context and license, see `README.md` in the root directory.
 
-## Ce que vous trouverez ici
-- Vision produit et architecture cible.
-- Synthese des choix techniques et liens vers les POC.
-- Ressources pratiques pour contribuer : code of conduct, licence, arborescence.
+## What you'll find here
+- Product vision and target architecture.
+- Summary of technical choices and links to POCs.
+- Practical resources for contributing: code of conduct, license, directory structure.
 
-## Stack retenue (aperçu)
-- Backend : Go pour la logique metier et l orchestration des AREAs.
-- Web : Next.js pour une UI rapide, SEO-friendly et simple a deployer.
-- Mobile : Flutter pour une experience multi-plateforme coherente.
-- Donnees : PostgreSQL pour le schema relationnel principal (JSONB si besoin).
-- Detail complet et justification : voir `technologies.md`.
+## Selected stack (overview)
+- Backend: Go for business logic and AREA orchestration.
+- Web: Next.js for a fast, SEO-friendly, and easy-to-deploy UI.
+- Mobile: Flutter for a consistent cross-platform experience.
+- Data: PostgreSQL for the primary relational schema (JSONB if needed).
+- Full details and justification: see `technologies.md`.
 
-## Organisation rapide du depot
-- `README.md` : presentation generale du projet et objectifs.
-- `POC/Backend`, `POC/Web`, `POC/Mobile`, `POC/DB` : notes de comparaison et exemples minimaux issus des POC.
-- `CODE_OF_CONDUCT.md` et `LICENSE` : gouvernance et cadre legal.
+## Quick Repository Organization
+- `README.md`: General project overview and objectives.
+- `POC/Backend`, `POC/Web`, `POC/Mobile`, `POC/DB`: Comparison notes and minimal examples from the POCs.
+- `CODE_OF_CONDUCT.md` and `LICENSE`: Governance and legal framework.
